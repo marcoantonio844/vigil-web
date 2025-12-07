@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛡️ VIGIL OPS - Tactical Surveillance Platform
 
-## Getting Started
+> **Status:** v1.0 (Stable) | **Tipo:** PWA (Progressive Web App)
 
-First, run the development server:
+O **VIGIL OPS** é uma aplicação web de segurança pessoal desenvolvida para transformar qualquer smartphone ou computador em uma Central de Comando Tática. O sistema utiliza sensores nativos do dispositivo (GPS, Câmera, Microfone, Giroscópio, Bateria) para fornecer consciência situacional e resposta rápida em emergências.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![VIGIL OPS Dashboard](https://via.placeholder.com/800x400?text=Preview+do+Dashboard) 
+*(Dica: Depois você pode trocar esse link por um print real da sua tela)*
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Funcionalidades de Elite
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🛰️ Monitoramento & Rastreamento
+- **Mapa Tático em Tempo Real:** Integração com Leaflet/OpenStreetMap com tema "Dark Matter".
+- **GPS de Alta Precisão:** Rastreamento contínuo com atualização dinâmica de coordenadas.
+- **Geo-fencing:** Visualização de zonas de perigo e áreas seguras no mapa.
+- **Link Mágico:** Compartilhamento de localização ao vivo via link seguro (expirável).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 🚨 Protocolos de Segurança (SOS)
+- **Modo Pânico:** Botão de acionamento rápido com contagem regressiva.
+- **Feedback por Voz (TTS):** O sistema fala com o usuário ("Mantenha a calma, ajuda enviada").
+- **Integração WhatsApp:** Disparo automático de localização para contatos de emergência pré-configurados.
+- **Monitor de Ausência (Dead Man's Switch):** Timer que dispara alerta se o usuário não fizer check-in.
 
-## Learn More
+### 💻 Interface Tática (Dashboard)
+- **VIGIL AI (Comandos de Voz):** Controle o sistema falando ("Ativar Alerta", "Status", "Mapa").
+- **Câmera Tática:** Feed de vídeo ao vivo com filtros de visão noturna e sobreposição de dados (HUD).
+- **Telemetria Real:** Leitura de nível de bateria, tipo de conexão (4G/5G/Wifi) e relógio do sistema.
+- **Radar Meteorológico:** Dados de clima em tempo real baseados na localização atual.
 
-To learn more about Next.js, take a look at the following resources:
+### 📱 Tecnologia PWA
+- **Instalável:** Funciona como aplicativo nativo (Android/iOS/Windows).
+- **Imersivo:** Modo Tela Cheia e persistência de dados local (LocalStorage).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Tech Stack (Tecnologias)
 
-## Deploy on Vercel
+* **Core:** [Next.js 14](https://nextjs.org/) (React)
+* **Estilização:** [Tailwind CSS](https://tailwindcss.com/) (Design Responsivo & Animações)
+* **Mapas:** React Leaflet & CartoDB
+* **Sensores & APIs:**
+    * Geolocation API (GPS)
+    * Web Speech API (Reconhecimento de Voz e Fala)
+    * MediaDevices API (Câmera)
+    * Battery Status API & Network Information API
+* **Deploy:** Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ⚠️ Nota Legal
+Este projeto foi desenvolvido para fins de estudo e segurança pessoal. O autor não se responsabiliza pelo uso indevido das ferramentas de monitoramento.
+
+---
+*Desenvolvido por [Marco Antonio Santana]*
